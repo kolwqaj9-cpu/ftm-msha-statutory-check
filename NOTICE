@@ -1,0 +1,7 @@
+FTM × MSHA Statutory Check — FollowTheMoney × U.S. MSHA corporate entity reconciliation probe
+
+U.S. federal public records (MSHA) are in the U.S. Public Domain (17 U.S.C. § 105). Not affiliated with or endorsed by the U.S. Department of Labor or MSHA. Schema mapping follows the FollowTheMoney open specification (MIT licence attribution). This probe is an independent third-party reconciliation tool.
+
+Point-in-time snapshot: snapshot_ts_utc = 2026-12-31T15:31:13Z. Data reflects public register status only as of that snapshot; it does not represent the current real-time legal status.
+Probabilistic blind screen and Non-FCRA notice: the client-side zero-upload Bloom screen has a theoretical hash-collision false-positive rate of <= 0.1%. It covers corporate entities only (no natural persons) and is NOT a FCRA consumer report. All outputs are objective set-differences and hash-fingerprint comparisons of public records; they are not legal advice and do not constitute any finding of wrongdoing or liability.
+Honest self-serve unlock: the free tier is the in-browser zero-upload full-base blind screen plus 5 objective sample rows. The full offline .parquet / .duckdb package is available via the self-serve catalogue at determinationdata.com or asynchronous written delivery at records@determinationdata.com (no sales calls, no video meetings). Machine-to-machine pricing is published as a standard HTTP 402 quote list.

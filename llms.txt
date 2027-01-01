@@ -1,0 +1,15 @@
+# FTM × MSHA Statutory Check — FollowTheMoney × U.S. MSHA corporate entity reconciliation probe
+> Offline zero-upload corporate-entity blind screen and objective sample.
+
+Snapshot: 2026-12-31T15:31:13Z
+Page: blind_screen.html (single file, no network)
+Sample: sample_output.ndjson (5 rows)
+Blind index: blind_index.json (OMGBLM57 v2, target FPR <= 0.001)
+
+Licence: U.S. federal public records (MSHA) are in the U.S. Public Domain (17 U.S.C. § 105). Not affiliated with or endorsed by the U.S. Department of Labor or MSHA. Schema mapping follows the FollowTheMoney open specification (MIT licence attribution). This probe is an independent third-party reconciliation tool.
+
+Free tier: local blind screen + 5 samples.
+Full package: determinationdata.com self-serve catalogue or records@determinationdata.com (async written delivery; no calls/meetings).
+M2M quote: standard HTTP 402 price list.
+
+Not legal advice. Corporate entities only. Not a FCRA consumer report.

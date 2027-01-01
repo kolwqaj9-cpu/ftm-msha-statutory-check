@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "determinationdata-statutory-desk-ftm-msha"
+version = "1.0.0"
+description = "FTM × MSHA Statutory Check — FollowTheMoney × U.S. MSHA corporate entity reconciliation probe"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+dd-statutory-desk-ftm-msha = "determinationdata_statutory_desk_ftm_msha.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
